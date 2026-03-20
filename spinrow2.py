@@ -1,0 +1,2 @@
+from spinrow import*
+main()
